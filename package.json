@@ -1,6 +1,6 @@
 {
   "name": "react-awesome-slider",
-  "version": "4.0.3",
+  "version": "4.1.0",
   "description": "React Awesome Slider is a 60fps performant, extendable, highly customisable, production ready React Component that renders a media (image/video) gallery slider carousel.",
   "main": "dist/index.js",
   "author": "Rafael Caferati",
@@ -14,12 +14,12 @@
     "url": "https://github.com/rcaferati/react-awesome-slider/issues"
   },
   "scripts": {
-    "start": "webpack-dev-server -d --config webpack.demo.config.js",
-    "build": "webpack --mode production",
-    "build:scss": "webpack --mode production --config webpack.scss.config.js && rm ./dist/styles.js ./dist/lettering.js ./dist/captioned.js",
-    "build:website": "webpack --mode production --config webpack.website.config.js",
-    "build:server": "webpack --mode production --config webpack.server.config.js",
-    "build:animations": "babel-node ./scss-builder.js",
+    "start": "node init && webpack-dev-server -d --config webpack.demo.config.js",
+    "build": "node init && webpack --mode production",
+    "build:scss": "node init && webpack --mode production --config webpack.scss.config.js && rm ./dist/styles.js ./dist/lettering.js ./dist/captioned.js",
+    "build:website": "node init && webpack --mode production --config webpack.website.config.js",
+    "build:server": "node init && webpack --mode production --config webpack.server.config.js",
+    "build:animations": "node init && babel-node ./scss-builder.js",
     "test": "jest",
     "lint": "eslint src/**",
     "prepublish": "npm run build && npm run build:scss && npm run build:animations"
