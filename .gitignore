@@ -57,7 +57,6 @@ typings/
 *.tgz
 
 # dotenv environment variable files
-.env*
 
 # gatsby files
 .cache/
@@ -72,3 +71,4 @@ yarn-error.log
 .pnp.js
 # Yarn Integrity file
 .yarn-integrity
+config.bat
